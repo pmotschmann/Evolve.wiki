@@ -1,5 +1,3 @@
-# Evolution
-
 The first phase of the game is evolution. The goal of this phase is to evolve from a single celled organism into a sentient species. Their are 25 possible outcomes to evolution which can not be controlled on a first run.
 
 This part of the game has two basic resources: RNA & DNA. You can freely harvest RNA, DNA costs 2 RNA to fuse.
