@@ -31,10 +31,6 @@ Eukaryotic Cells increase DNA capacity by 10
 Mitochondria increases RNA capacity by 50 and DNA capacity by 25
 
 ***
-## Mitochondria
-Mitochondria increases RNA capacity by 50 and DNA capacity by 25
-
-***
 ## Sexual Reproduction
 Sexual Reproduction is the first step in advanced evolution.
 
@@ -49,7 +45,7 @@ The next step in evolution is evolving into a multicellular creature.
 
 ***
 ## Spores, Poikilohydric, or Bilateral Symmetry
-The evolution path here depends on how you devolved earlier.
+The evolution path here depends on how you evolved earlier.
 
 * Phagocytosis -> Bilateral Symmetry -> Protostomes/Deuterostome
   * Protostomes -> Athropods
