@@ -6,7 +6,7 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <div>
     <u>Homeworld</u>: <b>Earth</b><br>
     <u>Genus</u>: <b>humanoid</b><br>
-    Humans are versatile creatures who are adept at bending the environment around them to suit their needs. They are a ambitious race who seek to expand their knowledge of the universe around them and build great empires.<br>
+    Humans are versatile creatures who are adept at bending the environment around them to suit their needs. They are an ambitious race who seek to expand their knowledge of the universe around them and build great empires.<br>
 
     * **Adaptable**
     * **Xenophobic**
