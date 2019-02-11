@@ -202,8 +202,7 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     </div>
 
 ***
-17. **Pterodacti**
-<br>
+17. **Pterodacti**<br>
     <div>
     <u>Homeworld</u>: <b>Crichton</b><br>
     <u>Genus</u>: <b>avian</b><br>
