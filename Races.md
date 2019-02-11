@@ -1,4 +1,4 @@
-There are 25 possible race outcomes after leaving the [evolution](https://github.com/pmotschmann/Evolve/wiki/Evolution) stage of the game. Each race belongs to a <u>Genus</u> that gives it shared traits with other members of the same <u>Genus</u> as well as having traits unique to their specific race. 
+There are 25 possible race outcomes after leaving the [evolution](https://github.com/pmotschmann/Evolve/wiki/Evolution) stage of the game. Each race belongs to a genus that gives it shared traits with other members of the same genus as well as having traits unique to their specific race. 
 
 ***
 
