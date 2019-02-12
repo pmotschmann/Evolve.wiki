@@ -8,6 +8,8 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>humanoid</b><br>
     Humans are versatile creatures who are adept at bending the environment around them to suit their needs. They are an ambitious race who seek to expand their knowledge of the universe around them and build great empires.<br>
 
+    * **Creative**
+    * **Diverse**
     * **Adaptable**
     * **Xenophobic**
     </div>
@@ -22,6 +24,8 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
 
     * **Studious**
     * **Arrogant**
+    * **Adaptable**
+    * **Xenophobic**
     </div>
 
 ***
@@ -33,6 +37,8 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
 
     * **Brute**
     * **Angry**
+    * **Adaptable**
+    * **Xenophobic**
     </div>
 
 ***
@@ -134,6 +140,7 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     Cyclops are large humanoid creatures who have a single giant eye. They have poor depth perception but are fairly social and intelligent.<br>
 
     * **Nearsighted**
+    * **Intelligent**
     * **Large**
     * **Strong**
     </div>
@@ -208,6 +215,7 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>avian</b><br>
     Pterodacti are decended from large featherless flying creatures. Their skin is leathery and they have long, narrow heads.<br>
 
+    * **Leathery**
     * **Hollow Bones**
     * **Rigid**
     </div>
