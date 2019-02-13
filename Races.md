@@ -159,11 +159,11 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     </div>
 
 ***
-13. **Tortollan**<br>
+13. **Tortoisan**<br>
     <div>
     <u>Homeworld</u>: <b>Splinter</b><br>
     <u>Genus</u>: <b>reptilian</b><br>
-    Tortollans are a reptilian species with shells on their backs, they are slow moving and good at hiding.<br>
+    Tortoisans are a reptilian species with shells on their backs, they are slow moving and good at hiding.<br>
 
     * **Slow**
     * **Armored**
