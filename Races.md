@@ -8,10 +8,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>humanoid</b><br>
     Humans are versatile creatures who are adept at bending the environment around them to suit their needs. They are an ambitious race who seek to expand their knowledge of the universe around them and build great empires.<br>
 
-    * **Creative**
-    * **Diverse**
-    * **Adaptable**
-    * **Xenophobic**
+    * **[Creative](https://github.com/pmotschmann/Evolve/wiki/Traits#creative)**
+    * **[Diverse](https://github.com/pmotschmann/Evolve/wiki/Traits#diverse)**
+    * **[Adaptable](https://github.com/pmotschmann/Evolve/wiki/Traits#adaptable)**
+    * **[Xenophobic](https://github.com/pmotschmann/Evolve/wiki/Traits#xenophobic)**
     </div>
 
 ***
@@ -22,10 +22,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>humanoid</b><br>
     Elves are typically tall and slender creatures with pointy ears, they tend to be reclusive but sharp of wit. Elves live long lives and often devote themselves to study seeking answers to the deep fundamental questions of the universe.<br>
 
-    * **Studious**
-    * **Arrogant**
-    * **Adaptable**
-    * **Xenophobic**
+    * **[Studious](https://github.com/pmotschmann/Evolve/wiki/Traits#studious)**
+    * **[Arrogant](https://github.com/pmotschmann/Evolve/wiki/Traits#arrogant)**
+    * **[Adaptable](https://github.com/pmotschmann/Evolve/wiki/Traits#adaptable)**
+    * **[Xenophobic](https://github.com/pmotschmann/Evolve/wiki/Traits#xenophobic)**
     </div>
 
 ***
@@ -35,10 +35,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>humanoid</b><br>
     Orcs tend to be large and muscular creatures who are slow of wit but contain immense brute strength. They typically try to solve problems with violence first, then seek a more rational solution only when that doesn't work.<br>
 
-    * **Brute**
-    * **Angry**
-    * **Adaptable**
-    * **Xenophobic**
+    * **[Brute](https://github.com/pmotschmann/Evolve/wiki/Traits#brute)**
+    * **[Angry](https://github.com/pmotschmann/Evolve/wiki/Traits#angry)**
+    * **[Adaptable](https://github.com/pmotschmann/Evolve/wiki/Traits#adaptable)**
+    * **[Xenophobic](https://github.com/pmotschmann/Evolve/wiki/Traits#xenophobic)**
     </div>
 
 ***
@@ -48,10 +48,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>animal</b><br>
     The cath are a feline race who are typically lazy. They are stealthy and adapt at hunting when motivated, however most cath prefer to laze about rather then work hard.<br>
 
-    * **Lazy**
-    * **Carnivore**
-    * **Beast**
-    * **Cautious**
+    * **[Lazy](https://github.com/pmotschmann/Evolve/wiki/Traits#lazy)**
+    * **[Carnivore](https://github.com/pmotschmann/Evolve/wiki/Traits#carnivore)**
+    * **[Beast](https://github.com/pmotschmann/Evolve/wiki/Traits#beast)**
+    * **[Cautious](https://github.com/pmotschmann/Evolve/wiki/Traits#cautious)**
     </div>
 
 ***
@@ -59,12 +59,12 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <div>
     <u>Homeworld</u>: <b>Wolvar</b><br>
     <u>Genus</u>: <b>animal</b><br>
-    The wolven are a canine race who usally move in organized packs. They are a highly social species and rarely undertake any task alone.<br>
+    The wolven are a canine race who usually move in organized packs. They are a highly social species and rarely undertake any task alone.<br>
 
-    * **Pack Mentality**
-    * **Tracker**
-    * **Beast**
-    * **Cautious**
+    * **[Pack Mentality](https://github.com/pmotschmann/Evolve/wiki/Traits#pack-mentality)**
+    * **[Tracker](https://github.com/pmotschmann/Evolve/wiki/Traits#tracker)**
+    * **[Beast](https://github.com/pmotschmann/Evolve/wiki/Traits#beast)**
+    * **[Cautious](https://github.com/pmotschmann/Evolve/wiki/Traits#cautious)**
     </div>
 
 ***
@@ -74,10 +74,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>animal</b><br>
     Centaur are a species of horse creatures who have human like upper bodies. They are fast moving and strong.<br>
 
-    * **Beast of Burden**
-    * **Herbivore**
-    * **Beast**
-    * **Cautious**
+    * **[Beast of Burden](https://github.com/pmotschmann/Evolve/wiki/Traits#beast-of-burden)**
+    * **[Herbivore](https://github.com/pmotschmann/Evolve/wiki/Traits#herbivore)**
+    * **[Beast](https://github.com/pmotschmann/Evolve/wiki/Traits#beast)**
+    * **[Cautious](https://github.com/pmotschmann/Evolve/wiki/Traits#cautious)**
     </div>
 
 ***
