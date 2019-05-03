@@ -87,10 +87,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>small</b><br>
     Kobolds are small humanoid creatures who are known for their infatuation with candles. They are adapt at hoarding as much stuff as possible.<br>
 
-    * **Pack Rat**
-    * **Paranoid**
-    * **Small**
-    * **Weak**
+    * **[Pack Rat](https://github.com/pmotschmann/Evolve/wiki/Traits#pack-rat)**
+    * **[Paranoid](https://github.com/pmotschmann/Evolve/wiki/Traits#paranoid)**
+    * **[Small](https://github.com/pmotschmann/Evolve/wiki/Traits#small)**
+    * **[Weak](https://github.com/pmotschmann/Evolve/wiki/Traits#weak)**
     </div>
 
 ***
@@ -100,10 +100,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>small</b><br>
     Goblins are small humanoid creatures who are known for their greed and cunning. They are highly intelligent but typically selfish in nature.<br>
 
-    * **Greedy**
-    * **Merchant**
-    * **Small**
-    * **Weak**
+    * **[Greedy](https://github.com/pmotschmann/Evolve/wiki/Traits#greedy)**
+    * **[Merchant](https://github.com/pmotschmann/Evolve/wiki/Traits#merchant)**
+    * **[Small](https://github.com/pmotschmann/Evolve/wiki/Traits#small)**
+    * **[Weak](https://github.com/pmotschmann/Evolve/wiki/Traits#weak)**
     </div>
 
 ***
@@ -113,10 +113,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>small</b><br>
     Gnomes are small humanoid creatures who are known for their superior intelligence. They are natural scientists and seek to expand their knowledge, often at the cost of safety and morality.<br>
 
-    * **Smart**
-    * **Puny**
-    * **Small**
-    * **Weak**
+    * **[Smart](https://github.com/pmotschmann/Evolve/wiki/Traits#smart)**
+    * **[Puny](https://github.com/pmotschmann/Evolve/wiki/Traits#puny)**
+    * **[Small](https://github.com/pmotschmann/Evolve/wiki/Traits#small)**
+    * **[Weak](https://github.com/pmotschmann/Evolve/wiki/Traits#weak)**
     </div>
 
 ***
@@ -126,10 +126,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>giant</b><br>
     Ogres are large humanoid creatures who are known for being kind of dumb. They are very strong with few other races being able to match their physical prowess, however they learn slowly.<br>
 
-    * **Dumb**
-    * **Tough**
-    * **Large**
-    * **Strong**
+    * **[Dumb](https://github.com/pmotschmann/Evolve/wiki/Traits#dumb)**
+    * **[Tough](https://github.com/pmotschmann/Evolve/wiki/Traits#tough)**
+    * **[Large](https://github.com/pmotschmann/Evolve/wiki/Traits#large)**
+    * **[Strong](https://github.com/pmotschmann/Evolve/wiki/Traits#strong)**
     </div>
 
 ***
@@ -139,10 +139,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>giant</b><br>
     Cyclops are large humanoid creatures who have a single giant eye. They have poor depth perception but are fairly social and intelligent.<br>
 
-    * **Nearsighted**
-    * **Intelligent**
-    * **Large**
-    * **Strong**
+    * **[Nearsighted](https://github.com/pmotschmann/Evolve/wiki/Traits#nearsighted)**
+    * **[Intelligent](https://github.com/pmotschmann/Evolve/wiki/Traits#intelligent)**
+    * **[Large](https://github.com/pmotschmann/Evolve/wiki/Traits#large)**
+    * **[Strong](https://github.com/pmotschmann/Evolve/wiki/Traits#strong)**
     </div>
 
 ***
@@ -152,10 +152,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>giant</b><br>
     Trolls are large humanoid creatures who are known for their regenerative powers. They are a hardy race highly resistant to disease and injury.<br>
 
-    * **Regenerative**
-    * **Gluttony**
-    * **Large**
-    * **Strong**
+    * **[Regenerative](https://github.com/pmotschmann/Evolve/wiki/Traits#regenerative)**
+    * **[Gluttony](https://github.com/pmotschmann/Evolve/wiki/Traits#gluttony)**
+    * **[Large](https://github.com/pmotschmann/Evolve/wiki/Traits#large)**
+    * **[Strong](https://github.com/pmotschmann/Evolve/wiki/Traits#strong)**
     </div>
 
 ***
@@ -165,10 +165,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>reptilian</b><br>
     Tortoisans are a reptilian species with shells on their backs, they are slow moving and good at hiding.<br>
 
-    * **Slow**
-    * **Armored**
-    * **Cold Blooded**
-    * **Scales**
+    * **[Slow](https://github.com/pmotschmann/Evolve/wiki/Traits#slow)**
+    * **[Armored](https://github.com/pmotschmann/Evolve/wiki/Traits#armored)**
+    * **[Cold Blooded](https://github.com/pmotschmann/Evolve/wiki/Traits#cold-blooded)**
+    * **[Scales](https://github.com/pmotschmann/Evolve/wiki/Traits#scales)**
     </div>
 
 ***
@@ -178,9 +178,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>reptilian</b><br>
     The gecks are a lizard species who can naturally camouflage themselves to their surroundings. They are very agile and fast moving.<br>
 
-    * **Chameleon**
-    * **Cold Blooded**
-    * **Scales**
+    * **[Optimistic](https://github.com/pmotschmann/Evolve/wiki/Traits#optimistic)**
+    * **[Chameleon](https://github.com/pmotschmann/Evolve/wiki/Traits#chameleon)**
+    * **[Cold Blooded](https://github.com/pmotschmann/Evolve/wiki/Traits#cold-blooded)**
+    * **[Scales](https://github.com/pmotschmann/Evolve/wiki/Traits#scales)**
     </div>
 
 ***
@@ -190,10 +191,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>reptilian</b><br>
     Slitheryn are a reptilian species who evolved from snakes. They have humanoid upper bodies but retain snake like lower halves.<br>
 
-    * **Venomous**
-    * **Forked Tongue**
-    * **Cold Blooded**
-    * **Scales**
+    * **[Slow Digestion](https://github.com/pmotschmann/Evolve/wiki/Traits#slow-digestion)**
+    * **[Forked Tongue](https://github.com/pmotschmann/Evolve/wiki/Traits#forked-tongue)**
+    * **[Cold Blooded](https://github.com/pmotschmann/Evolve/wiki/Traits#cold-blooded)**
+    * **[Scales](https://github.com/pmotschmann/Evolve/wiki/Traits#scales)**
     </div>
 
 ***
@@ -203,9 +204,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>avian</b><br>
     Arraak are a feathered species of flightless birds. Long ago they may have taken to the skies but modern Arraak are too heavy to fly.<br>
 
-    * **Resourceful**
-    * **Hollow Bones**
-    * **Rigid**
+    * **[Resourceful](https://github.com/pmotschmann/Evolve/wiki/Traits#resourceful)**
+    * **[Selenophobia](https://github.com/pmotschmann/Evolve/wiki/Traits#selenophobia)**
+    * **[Hollow Bones](https://github.com/pmotschmann/Evolve/wiki/Traits#hollow-bones)**
+    * **[Rigid](https://github.com/pmotschmann/Evolve/wiki/Traits#rigid)**
     </div>
 
 ***
@@ -215,9 +217,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>avian</b><br>
     Pterodacti are decended from large featherless flying creatures. Their skin is leathery and they have long, narrow heads.<br>
 
-    * **Leathery**
-    * **Hollow Bones**
-    * **Rigid**
+    * **[Leathery](https://github.com/pmotschmann/Evolve/wiki/Traits#leathery)**
+    * **[Pessimistic](https://github.com/pmotschmann/Evolve/wiki/Traits#pessimistic)**
+    * **[Hollow Bones](https://github.com/pmotschmann/Evolve/wiki/Traits#hollow-bones)**
+    * **[Rigid](https://github.com/pmotschmann/Evolve/wiki/Traits#rigid)**
     </div>
 
 ***
@@ -227,10 +230,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>avian</b><br>
     Dracnid are decended from large scaly flying creatures. They are tough being naturally armored, however they tend to be anti-social and greedy.<br>
 
-    * **Hoarder**
-    * **Solitary**
-    * **Hollow Bones**
-    * **Rigid**
+    * **[Hoarder](https://github.com/pmotschmann/Evolve/wiki/Traits#hoarder)**
+    * **[Solitary](https://github.com/pmotschmann/Evolve/wiki/Traits#solitary)**
+    * **[Hollow Bones](https://github.com/pmotschmann/Evolve/wiki/Traits#hollow-bones)**
+    * **[Rigid](https://github.com/pmotschmann/Evolve/wiki/Traits#rigid)**
     </div>
 
 ***
@@ -240,10 +243,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>plant</b><br>
     Ents are basically sentient trees who can uproot themselves and move around. They are large and slow moving, but fearsome and can get most of their nutrients from the sun.<br>
 
-    * **Kindling Kindred**
-    * **Pyrophobia**
-    * **Photosynth**
-    * **Asymmetrical**
+    * **[Kindling Kindred](https://github.com/pmotschmann/Evolve/wiki/Traits#kindling-kindred)**
+    * **[Pyrophobia](https://github.com/pmotschmann/Evolve/wiki/Traits#pyrophobia)**
+    * **[Photosynth](https://github.com/pmotschmann/Evolve/wiki/Traits#photosynth)**
+    * **[Asymmetrical](https://github.com/pmotschmann/Evolve/wiki/Traits#asymmetrical)**
     </div>
 
 ***
@@ -253,10 +256,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>plant</b><br>
     Cacti are small sentient plant creatures covered in spines. They are surprisingly fast moving, but easily startled.<br>
 
-    * **Hyper**
-    * **Skittish**
-    * **Photosynth**
-    * **Asymmetrical**
+    * **[Hyper](https://github.com/pmotschmann/Evolve/wiki/Traits#hyper)**
+    * **[Skittish](https://github.com/pmotschmann/Evolve/wiki/Traits#skittish)**
+    * **[Photosynth](https://github.com/pmotschmann/Evolve/wiki/Traits#photosynth)**
+    * **[Asymmetrical](https://github.com/pmotschmann/Evolve/wiki/Traits#asymmetrical)**
     </div>
 
 ***
@@ -266,10 +269,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>fungi</b><br>
     Sporgar are bizarre species that evolved from mold. They like to settle in damp humid places.<br>
 
-    * **Mushy**
-    * **Hydrophilic**
-    * **Spores**
-    * **Spongy**
+    * **[Crafty](https://github.com/pmotschmann/Evolve/wiki/Traits#crafty)**
+    * **[Hydrophilic](https://github.com/pmotschmann/Evolve/wiki/Traits#hydrophilic)**
+    * **[Spores](https://github.com/pmotschmann/Evolve/wiki/Traits#spores)**
+    * **[Spongy](https://github.com/pmotschmann/Evolve/wiki/Traits#spongy)**
     </div>
 
 ***
@@ -279,10 +282,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>fungi</b><br>
     The Shroomi are a race of mushroom like creatures. They like dark places away from sunlight.<br>
 
-    * **Toxic**
-    * **Nyctophilia**
-    * **Spores**
-    * **Spongy**
+    * **[Toxic](https://github.com/pmotschmann/Evolve/wiki/Traits#toxic)**
+    * **[Nyctophilia](https://github.com/pmotschmann/Evolve/wiki/Traits#nyctophilia)**
+    * **[Spores](https://github.com/pmotschmann/Evolve/wiki/Traits#spores)**
+    * **[Spongy](https://github.com/pmotschmann/Evolve/wiki/Traits#spongy)**
     </div>
 
 ***
@@ -292,10 +295,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>insectoid</b><br>
     Mantis are an insectoid species that resemble giant... mantis. They are quick but fragile.<br>
 
-    * **Fraile**
-    * **Quick**
-    * **Fast Growth**
-    * **High Metabolism**
+    * **[Fraile](https://github.com/pmotschmann/Evolve/wiki/Traits#fraile)**
+    * **[Malnutrition](https://github.com/pmotschmann/Evolve/wiki/Traits#malnutrition)**
+    * **[Fast Growth](https://github.com/pmotschmann/Evolve/wiki/Traits#fast-growth)**
+    * **[High Metabolism](https://github.com/pmotschmann/Evolve/wiki/Traits#high-metabolism)**
     </div>
 
 ***
@@ -305,9 +308,10 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>insectoid</b><br>
     Scorpid are a bipedal species with large claw hands and barbed tails. They are tough fighters naturally equipped for close combat.<br>
 
-    * **Claws**
-    * **Fast Growth**
-    * **High Metabolism**
+    * **[Claws](https://github.com/pmotschmann/Evolve/wiki/Traits#claws)**
+    * **[Atrophy](https://github.com/pmotschmann/Evolve/wiki/Traits#atrophy)**
+    * **[Fast Growth](https://github.com/pmotschmann/Evolve/wiki/Traits#fast-growth)**
+    * **[High Metabolism](https://github.com/pmotschmann/Evolve/wiki/Traits#high-metabolism)**
     </div>
 
 ***
@@ -317,7 +321,8 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>insectoid</b><br>
     Antid are a hivemind species descended from ants. Individually they are not intelligent but as their swarm gets bigger so does their collective intelligence.<br>
 
-    * **Hivemind**
-    * **Fast Growth**
-    * **High Metabolism**
+    * **[Hivemind](https://github.com/pmotschmann/Evolve/wiki/Traits#hivemind)**
+    * **[Tunneler](https://github.com/pmotschmann/Evolve/wiki/Traits#tunneler)**
+    * **[Fast Growth](https://github.com/pmotschmann/Evolve/wiki/Traits#fast-growth)**
+    * **[High Metabolism](https://github.com/pmotschmann/Evolve/wiki/Traits#high-metabolism)**
     </div>
