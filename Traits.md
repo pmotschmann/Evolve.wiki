@@ -1,4 +1,6 @@
 ### Adaptable
+<div>Your race is more easily modified by gene therapy.</div>
+<div>Genetic Mutations occur faster from gene tampering</div>
 
 ***
 ### Angry
@@ -21,7 +23,14 @@
 <div>Trade selling prices are slightly worse then normal</div>
 
 ***
+### Atrophy
+<div>Your race atrophies quicker when not well fed.</div>
+<div>More prone to starvation</div>
+
+***
 ### Beast
+<div>Your races keen senses help you detect the scent of prey.</div>
+<div>Hunting improved when it's windy</div>
 
 ***
 ### Beast of Burden
@@ -40,13 +49,17 @@
 
 ***
 ### Cautious
+<div>Your race is less effective at combat when it is precipitating.</div>
+<div>Rain reduces combat rating</div>
 
 ***
 ### Chameleon
+<div>Your species natural affinity for hiding has caused you to be more averse to having a standing army.</div>
+<div>Barracks have less soldiers</div>
 
 ***
 ### Claws
-<div>Your race is more effective in comabt.</div>
+<div>Your race is more effective in combat.</div>
 <div>Raises maximum bound for army score roll</div>
 
 ***
@@ -55,12 +68,19 @@
 <div>Weather affects productivity</div>
 
 ***
+### Crafty
+<div>Your race has a knack for crafting</div>
+<div>3% bonus craft ratio</div>
+
+***
 ### Creative
 <div>Your species natural creativity leads to faster development of super projects.</div>
 <div>A.R.P.A. Projects are 2% cheaper</div>
 
 ***
 ### Diverse
+<div>The diverse nature of your species makes working together as a cohesive military unit more difficult.</div>
+<div>Training soldiers takes longer</div>
 
 ***
 ### Dumb
@@ -71,9 +91,6 @@
 ### Fast Growth
 <div>Your species gestates quickly, population thus raises faster then other species.</div>
 <div>Greatly increases odds of population growth each cycle</div>
-
-***
-### Forked Tongue
 
 ***
 ### Frail
@@ -89,6 +106,11 @@
 ### Greedy
 <div>Your race is greedy and will not willingly part with money, reduces income from taxes.</div>
 <div>Lowers income from taxes</div>
+
+***
+### Hard of Hearing
+<div>Your species has poor hearing and thus lectures are less effective.</div>
+<div>University science cap gain reduced by 5%</div>
 
 ***
 ### Herbivore
@@ -107,6 +129,8 @@
 
 ***
 ### Hollow Bones
+<div>Your species has light weight bones and requires less crafted materials to build structures.</div>
+<div>Less Crafted Materials Needed</div>
 
 ***
 ### Hoarder
@@ -139,12 +163,14 @@
 <div>All production is lowered when the temperature is hot</div>
 
 ***
+### Malnutrition
+<div>Your race can function while suffering from malnutrition better then most.</div>
+<div>The rationing penalty is weaker</div>
+
+***
 ### Merchant
 <div>Your race has an innate gift for haggling.</div>
 <div>Better commodity selling prices</div>
-
-***
-### Mushy
 
 ***
 ### Nearsighted
@@ -155,6 +181,11 @@
 ### Nyctophilia
 <div>Your race does not like direct sunlight, they are less productive when it's sunny.</div>
 <div>Productivity is lost when it is sunny</div>
+
+***
+### Optimistic
+<div>Your race always tries to look for the best possible outcome.</div>
+<div>Minor reduction to stress</div>
 
 ***
 ### Pack Mentality
@@ -172,6 +203,11 @@
 <div>Bank capacity reduced by 10%</div>
 
 ***
+### Pessimistic
+<div>Your race gets depressed easily.</div>
+<div>Minor increase to stress</div>
+
+***
 ### Photosynth
 <div>Your race produces part of its food requirements through photosynthesis with the sun.</div>
 <div>Reduces food requirements dependent on sunshine.</div>
@@ -187,18 +223,19 @@
 <div>Smelter productivity is reduced</div>
 
 ***
-### Quick
-
-***
 ### Regenerative
 <div>Your race inherently heals quickly.</div>
 <div>Wounded soldiers heal twice as fast</div>
 
 ***
 ### Resourceful
+<div>Your species resourcefulness leads to less waste when crafting.</div>
+<div>Crafting costs are reduced slightly</div>
 
 ***
 ### Rigid
+<div>Your race has a stiff skeletal structure and crafts less efficiently.</div>
+<div>Crafting production lowered slightly</div>
 
 ***
 ### Scales
@@ -221,6 +258,11 @@
 <div>The game moves at a 10% slower pace</div>
 
 ***
+### Slow Digestion
+<div>Your race digests food slowly and thus will not starve as easily.</div>
+<div>Your race is more resilient to starvation</div>
+
+***
 ### Small
 <div>Your race is small and thus requires less materials to build things.</div>
 <div>Reduces cost creep multipliers by 0.01</div>
@@ -237,9 +279,13 @@
 
 ***
 ### Spongy
+<div>Your species doesn't propagate when it's precipitating</div>
+<div>Birthrate decreased when it's raining</div>
 
 ***
 ### Spores
+<div>Your species propagates quickly when it's windy</div>
+<div>Birthrate increased when it's windy</div>
 
 ***
 ### Strong
@@ -257,17 +303,19 @@
 <div>Mining output increased by 10%</div>
 
 ***
-### Tracker
-<div>Your race excels at tracking game, and thus produces more from hunting.</div>
-<div>10% increased gains from hunting</div>
-
-***
 ### Toxic
 <div>Your species natural toxicity makes you resistant to toxic workplaces and thus are more productive in factories.</div>
 <div>Factory type jobs are more productive</div>
 
 ***
-### Venomous
+### Tracker
+<div>Your race excels at tracking game, and thus produces more from hunting.</div>
+<div>10% increased gains from hunting</div>
+
+***
+### Tunneler
+<div>Your species is naturally adept at digging tunnels which make mine shafts cheaper to produce.</div>
+<div>Mines and Coal Mines are cheaper</div>
 
 ***
 ### Weak
