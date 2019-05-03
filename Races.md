@@ -192,7 +192,7 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     Slitheryn are a reptilian species who evolved from snakes. They have humanoid upper bodies but retain snake like lower halves.<br>
 
     * **[Slow Digestion](https://github.com/pmotschmann/Evolve/wiki/Traits#slow-digestion)**
-    * **[Forked Tongue](https://github.com/pmotschmann/Evolve/wiki/Traits#forked-tongue)**
+    * **[Hard of Hearing ](https://github.com/pmotschmann/Evolve/wiki/Traits#hard-of-hearing )**
     * **[Cold Blooded](https://github.com/pmotschmann/Evolve/wiki/Traits#cold-blooded)**
     * **[Scales](https://github.com/pmotschmann/Evolve/wiki/Traits#scales)**
     </div>
