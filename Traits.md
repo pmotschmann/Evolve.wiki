@@ -163,6 +163,11 @@
 <div>All production is lowered when the temperature is hot</div>
 
 ***
+### Leathery
+<div>Your race has leathery skin which makes you more weather resistant.</div>
+<div>Morale penalty from some weather conditions are reduced.</div>
+
+***
 ### Malnutrition
 <div>Your race can function while suffering from malnutrition better then most.</div>
 <div>The rationing penalty is weaker</div>
