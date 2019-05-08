@@ -100,7 +100,7 @@
 ***
 ### Gluttony
 <div>Your species is always hungry and eats extra food.</div>
-<div>Eats 25% more food</div>
+<div>Eats 10% more food</div>
 
 ***
 ### Greedy
@@ -120,7 +120,7 @@
 ***
 ### High Metabolism
 <div>Your species metabolizes food quickly, as a result you need more of it.</div>
-<div>Food requirements increased by 10%</div>
+<div>Food requirements increased by 5%</div>
 
 ***
 ### Hivemind
