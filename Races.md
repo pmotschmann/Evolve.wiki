@@ -269,8 +269,8 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     <u>Genus</u>: <b>fungi</b><br>
     Sporgar are bizarre species that evolved from mold. They like to settle in damp humid places.<br>
 
-    * **[Crafty](https://github.com/pmotschmann/Evolve/wiki/Traits#crafty)**
-    * **[Hydrophilic](https://github.com/pmotschmann/Evolve/wiki/Traits#hydrophilic)**
+    * **[Infectious](https://github.com/pmotschmann/Evolve/wiki/Traits#infectious)**
+    * **[Parasite](https://github.com/pmotschmann/Evolve/wiki/Traits#parasite)**
     * **[Spores](https://github.com/pmotschmann/Evolve/wiki/Traits#spores)**
     * **[Spongy](https://github.com/pmotschmann/Evolve/wiki/Traits#spongy)**
     </div>
