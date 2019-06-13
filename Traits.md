@@ -148,6 +148,11 @@
 <div>The game moves at a 5% faster pace</div>
 
 ***
+### Infectious
+<div>Your race spreads by infecting other creatures and taking over the host body.</div>
+<div>Attacking has a chance to infect other creatures and grow your population</div>
+
+***
 ### Kindling Kindred
 <div>Your race is adverse to cutting down trees for lumber, all lumber costs are removed but other costs are increased.</div>
 <div>Lumber is no longer a resource, however other costs are increased for anything that would have used lumber to compensate.</div>
@@ -206,6 +211,11 @@
 ### Paranoid
 <div>Your race is paranoid and doesn't trust banks.</div>
 <div>Bank capacity reduced by 10%</div>
+
+***
+### Parasite
+<div>Your species is a parasite and must infect host victims to grow.</div>
+<div>You can only reproduce by infecting victims, spores sometimes find a victim when it's windy</div>
 
 ***
 ### Pessimistic
