@@ -153,6 +153,11 @@
 <div>Attacking has a chance to infect other creatures and grow your population</div>
 
 ***
+### Intelligent
+<div>Not yet implemented</div>
+<div>Will do smart things! maybe</div>
+
+***
 ### Kindling Kindred
 <div>Your race is adverse to cutting down trees for lumber, all lumber costs are removed but other costs are increased.</div>
 <div>Lumber is no longer a resource, however other costs are increased for anything that would have used lumber to compensate.</div>
