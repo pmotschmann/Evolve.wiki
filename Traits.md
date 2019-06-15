@@ -154,8 +154,8 @@
 
 ***
 ### Intelligent
-<div>Not yet implemented</div>
-<div>Will do smart things! maybe</div>
+<div>Your species always leverages the latest advancements in science to it's full benefit.</div>
+<div>Professors and Scientists add a global production bonus</div>
 
 ***
 ### Kindling Kindred
