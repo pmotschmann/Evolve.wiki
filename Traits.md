@@ -75,7 +75,7 @@
 ***
 ### Creative
 <div>Your species natural creativity leads to faster development of super projects.</div>
-<div>A.R.P.A. Projects are 2% cheaper</div>
+<div>A.R.P.A. Projects are 5% cheaper</div>
 
 ***
 ### Diverse
@@ -135,7 +135,7 @@
 ***
 ### Hoarder
 <div>Your race loves to hoard money.</div>
-<div>Banks can store 10% more money</div>
+<div>Banks can store 20% more money</div>
 
 ***
 ### Hydrophilic
@@ -205,7 +205,7 @@
 ***
 ### Pack Mentality
 <div>Your race prefers to live in groups.</div>
-<div>Cabins cost more, but cottages cost less.</div>
+<div>Cabins cost more, but cottages and apartments cost less.</div>
 
 ***
 ### Pack Rat
@@ -245,7 +245,7 @@
 ***
 ### Regenerative
 <div>Your race inherently heals quickly.</div>
-<div>Wounded soldiers heal twice as fast</div>
+<div>Wounded soldiers heal 4x as fast</div>
 
 ***
 ### Resourceful
@@ -320,12 +320,12 @@
 ***
 ### Tough
 <div>Your race is tough and can withstand the most grueling jobs without succumbing to weakness.</div>
-<div>Mining output increased by 10%</div>
+<div>Mining output increased by 25%</div>
 
 ***
 ### Toxic
 <div>Your species natural toxicity makes you resistant to toxic workplaces and thus are more productive in factories.</div>
-<div>Factory type jobs are more productive</div>
+<div>Factory type jobs are 25% more productive</div>
 
 ***
 ### Tracker
