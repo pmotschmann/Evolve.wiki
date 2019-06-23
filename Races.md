@@ -326,3 +326,33 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     * **[Fast Growth](https://github.com/pmotschmann/Evolve/wiki/Traits#fast-growth)**
     * **[High Metabolism](https://github.com/pmotschmann/Evolve/wiki/Traits#high-metabolism)**
     </div>
+
+**Advanced Races**
+
+There are some hidden races in the game which you must discover on your own
+
+1. **Sharkin**<br>
+    <div>
+    <u>Homeworld</u>: <b>Baidam</b><br>
+    <u>Genus</u>: <b>Aquatic</b><br>
+    Sharkin are an aquatic species descended from aggressive fish that have large mouths with lots of sharp teeth. Although they can roam on land they prefer to stay underwater.<br>
+
+    * **[Frenzy](https://github.com/pmotschmann/Evolve/wiki/Traits#frenzy)**
+    * **[Apex Predator](https://github.com/pmotschmann/Evolve/wiki/Traits#apex-predator)**
+    * **[Submerged](https://github.com/pmotschmann/Evolve/wiki/Traits#submerged)**
+    * **[Low Light](https://github.com/pmotschmann/Evolve/wiki/Traits#low-light)**
+    </div>
+
+***
+
+2. **Octigoran**<br>
+    <div>
+    <u>Homeworld</u>: <b>Cetus</b><br>
+    <u>Genus</u>: <b>Aquatic</b><br>
+    Octigoran are an aquatic species of cephalopod who have eight tentacles. They can mimic walking on land using their appendages as makeshift legs but are most at home underwater.<br>
+
+    * **[Invertebrate](https://github.com/pmotschmann/Evolve/wiki/Traits#invertebrate)**
+    * **[Suction Grip](https://github.com/pmotschmann/Evolve/wiki/Traits#suction-grip)**
+    * **[Submerged](https://github.com/pmotschmann/Evolve/wiki/Traits#submerged)**
+    * **[Low Light](https://github.com/pmotschmann/Evolve/wiki/Traits#low-light)**
+    </div>
