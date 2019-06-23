@@ -8,6 +8,11 @@
 <div>When hungry you get hangry, low food penalty is more severe</div>
 
 ***
+### Apex Predator
+<div>You are a very dangerous predator. Hunting and combat effectiveness is increased but armor technology is unusable.</div>
+<div>Army combat and hunting ratings are raised substantially, but you can not research armor upgrades</div>
+
+***
 ### Armored
 <div>Your race is naturally armored and thus less likely to be fatally wounded in battle.</div>
 <div>Less soldiers die in combat</div>
@@ -98,6 +103,11 @@
 <div>More soldiers die in combat</div>
 
 ***
+### Frenzy
+<div>The scent of blood sends your troops into a frenzy increasing your morale temporarily.</div>
+<div>Combat raises morale, but this effect decays over time</div>
+
+***
 ### Gluttony
 <div>Your species is always hungry and eats extra food.</div>
 <div>Eats 10% more food</div>
@@ -158,6 +168,11 @@
 <div>Professors and Scientists add a global production bonus</div>
 
 ***
+### Invertebrate
+<div>Your lack of a skeletal structure means you can't haul away as much loot from battle.</div>
+<div>10% Reduced loot from combat victories.</div>
+
+***
 ### Kindling Kindred
 <div>Your race is adverse to cutting down trees for lumber, all lumber costs are removed but other costs are increased.</div>
 <div>Lumber is no longer a resource, however other costs are increased for anything that would have used lumber to compensate.</div>
@@ -176,6 +191,11 @@
 ### Leathery
 <div>Your race has leathery skin which makes you more weather resistant.</div>
 <div>Morale penalty from some weather conditions are reduced.</div>
+
+***
+### Low Light
+<div>Sunlight does not penetrate into the depths of the ocean easily and farming activities are less effective as a result.</div>
+<div>Farm and farmer output reduced by 10%</div>
 
 ***
 ### Malnutrition
@@ -316,6 +336,16 @@
 ### Studious
 <div>Your race is more focused when studying then average. Knowledge is gained faster as a result.</div>
 <div>Professors generate an extra 0.25 Knowledge per second</div>
+
+***
+### Suction Grip
+<div>Your superior grip boosts all productivity.</div>
+<div>8% productivity boost, one for each limb.</div>
+
+***
+### Submerged
+<div>Your species lives primarily underwater and is thus not affected by most weather.</div>
+<div>Weather effects are ignored.</div>
 
 ***
 ### Tough
