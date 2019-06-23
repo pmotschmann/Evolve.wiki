@@ -327,7 +327,11 @@ There are 25 possible race outcomes after leaving the [evolution](https://github
     * **[High Metabolism](https://github.com/pmotschmann/Evolve/wiki/Traits#high-metabolism)**
     </div>
 
+***
+
 **Advanced Races**
+
+***
 
 There are some hidden races in the game which you must discover on your own
 
