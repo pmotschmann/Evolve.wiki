@@ -104,8 +104,8 @@
 
 ***
 ### Frenzy
-<div>The scent of blood sends your troops into a frenzy increasing your morale temporarily.</div>
-<div>Combat raises morale, but this effect decays over time</div>
+<div>The scent of blood sends your troops into a frenzy increasing your morale temporarily. You are also immune to the warmonger penalty.</div>
+<div>Combat raises morale, but this effect decays over time. No warmonger penalty.</div>
 
 ***
 ### Gluttony
