@@ -73,6 +73,16 @@
 <div>Weather affects productivity</div>
 
 ***
+### Compact
+<div>You are very small, and thus do not need many materials to construct things.</div>
+<div>You hardly take up any space at all</div>
+
+***
+### conniving
+<div>Your conniving ways get you the best deals in trade.</div>
+<div>Better trade deals</div>
+
+***
 ### Crafty
 <div>Your race has a knack for crafting</div>
 <div>3% bonus craft ratio</div>
@@ -93,9 +103,19 @@
 <div>Knowledge costs increased by 5%</div>
 
 ***
+### Evil
+<div>Your race is pure evil.</div>
+<div>You are pure evil</div>
+
+***
 ### Fast Growth
 <div>Your species gestates quickly, population thus raises faster then other species.</div>
 <div>Greatly increases odds of population growth each cycle</div>
+
+***
+### Fiery
+<div>Your skin burns with unholy fire making you one of the most feared opponents on the battlefield.</div>
+<div>Major war bonus</div>
 
 ***
 ### Frail
@@ -156,6 +176,11 @@
 ### Hyper
 <div>Your race can never sit still and is always doing something.</div>
 <div>The game moves at a 5% faster pace</div>
+
+***
+### Immoral
+<div>Your race is immoral and delights in conflict..</div>
+<div>Warmonger is a bonus instead of a penalty</div>
 
 ***
 ### Infectious
@@ -241,6 +266,11 @@
 ### Parasite
 <div>Your species is a parasite and must infect host victims to grow.</div>
 <div>You can only reproduce by infecting victims, spores sometimes find a victim when it's windy</div>
+
+***
+### Pathetic
+<div>You are pathetic in combat, the other demons view you as vermin.</div>
+<div>You suck at combat</div>
 
 ***
 ### Pessimistic
@@ -346,6 +376,11 @@
 ### Submerged
 <div>Your species lives primarily underwater and is thus not affected by most weather.</div>
 <div>Weather effects are ignored.</div>
+
+***
+### Terrifying
+<div>You are so terrifying that no one will trade with you.</div>
+<div>No one will trade with you</div>
 
 ***
 ### Tough
