@@ -360,3 +360,30 @@ There are some hidden races in the game which you must discover on your own
     * **[Submerged](https://github.com/pmotschmann/Evolve/wiki/Traits#submerged)**
     * **[Low Light](https://github.com/pmotschmann/Evolve/wiki/Traits#low-light)**
     </div>
+
+***
+
+3. **Balorg**<br>
+    <div>
+    <u>Homeworld</u>: <b>Abyss</b><br>
+    <u>Genus</u>: <b>Demonic</b><br>
+    Balorg are a fiery race of demons who inhabit the abyss. Their skin literally burns with hellfire and few who gaze upon them live to tell the tale.<br>
+
+    * **[Fiery](https://github.com/pmotschmann/Evolve/wiki/Traits#fiery)**
+    * **[Terrifying](https://github.com/pmotschmann/Evolve/wiki/Traits#terrifying)**
+    * **[Immoral](https://github.com/pmotschmann/Evolve/wiki/Traits#immoral)**
+    * **[Evil](https://github.com/pmotschmann/Evolve/wiki/Traits#evil)**
+    </div>
+
+4. **Imp**<br>
+    <div>
+    <u>Homeworld</u>: <b>Baator</b><br>
+    <u>Genus</u>: <b>Demonic</b><br>
+    Imps are a small race of demonic creatures who delight in tormenting their victims with pranks that are far from harmless.<br>
+
+    * **[Compact](https://github.com/pmotschmann/Evolve/wiki/Traits#compact)**
+    * **[Conniving](https://github.com/pmotschmann/Evolve/wiki/Traits#conniving)**
+    * **[Pathetic](https://github.com/pmotschmann/Evolve/wiki/Traits#pathetic)**
+    * **[Immoral](https://github.com/pmotschmann/Evolve/wiki/Traits#immoral)**
+    * **[Evil](https://github.com/pmotschmann/Evolve/wiki/Traits#evil)**
+    </div>
